@@ -1,0 +1,66 @@
+﻿@page "/trainers/create"
+@inject ITrainerService TrainerService
+@inject NavigationManager NavManager
+
+<PageTitle>Tambah Trainer</PageTitle>
+
+<h3>Tambah Trainer Baru</h3>
+
+<EditForm Model="@trainer" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group">
+        <label for="Name">Nama Trainer</label>
+        <InputText id="Name" class="form-control" @bind-Value="trainer.Name" />
+    </div>
+
+    <div class="form-group">
+        <label for="Email">Email</label>
+        <InputText id="Email" class="form-control" @bind-Value="trainer.Email" />
+    </div>
+
+    <div class="form-group">
+        <label for="Phone">Nomor Telepon</label>
+        <InputText id="Phone" class="form-control" @bind-Value="trainer.Phone" />
+    </div>
+
+    <div class="form-group">
+        <label for="Address">Alamat</label>
+        <InputText id="Address" class="form-control" @bind-Value="trainer.Address" />
+    </div>
+
+    <div class="form-group">
+        <label for="Expertise">Keahlian</label>
+        <InputText id="Expertise" class="form-control" @bind-Value="trainer.Expertise" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tambah Trainer</button>
+</EditForm>
+
+<button class="btn btn-secondary mt-2" @onclick="BackToList">Kembali ke Daftar Trainer</button>
+
+@code {
+    private TrainerCreateUpdateDto trainer = new TrainerCreateUpdateDto();
+
+    private async Task HandleValidSubmit()
+    {
+        try
+        {
+            // Kirim data trainer ke backend untuk ditambahkan
+            await TrainerService.CreateTrainerAsync(trainer);
+            // Setelah berhasil, kembali ke halaman daftar trainer
+            NavManager.NavigateTo("/trainers");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error creating trainer: {ex.Message}");
+            // Tampilkan error jika gagal
+        }
+    }
+
+    private void BackToList()
+    {
+        NavManager.NavigateTo("/trainers");
+    }
+}

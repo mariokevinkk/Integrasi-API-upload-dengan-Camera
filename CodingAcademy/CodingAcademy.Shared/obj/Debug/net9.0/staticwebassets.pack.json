@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CodingAcademy.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CodingAcademy.Shared.29309obb47.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\course-icon.png",
+      "PackagePath": "staticwebassets\\NewFolder\\course-icon.png"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\trainer-icon.png",
+      "PackagePath": "staticwebassets\\NewFolder\\trainer-icon.png"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.CodingAcademy.Shared.props",
+      "PackagePath": "build\\CodingAcademy.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.CodingAcademy.Shared.props",
+      "PackagePath": "buildMultiTargeting\\CodingAcademy.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.CodingAcademy.Shared.props",
+      "PackagePath": "buildTransitive\\CodingAcademy.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

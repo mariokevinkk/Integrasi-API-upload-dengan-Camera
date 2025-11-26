@@ -1,0 +1,78 @@
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.runtime.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.deps.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.csproj.AssemblyReference.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.AssemblyInfoInputs.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.AssemblyInfo.cs
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.csproj.CoreCompileInputs.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.sourcelink.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\bundle\CodingAcademy.Shared.styles.css
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\projectbundle\CodingAcademy.Shared.bundle.scp.css
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\d86gw1heng-da95v2qkru.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\wbqftww4oj-6gzpyzhau4.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\hp1wpi132n-8inm30yfxf.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\jxdrp2e3n2-29309obb47.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\nwbch760qb-29309obb47.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.development.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.CodingAcademy.Shared.props
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.CodingAcademy.Shared.props
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.CodingAcademy.Shared.props
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\refint\CodingAcademy.Shared.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\ref\CodingAcademy.Shared.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.runtime.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.deps.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\bin\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.csproj.AssemblyReference.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.AssemblyInfoInputs.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.AssemblyInfo.cs
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.csproj.CoreCompileInputs.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.sourcelink.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\bundle\CodingAcademy.Shared.styles.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\scopedcss\projectbundle\CodingAcademy.Shared.bundle.scp.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\d86gw1heng-da95v2qkru.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\wbqftww4oj-6gzpyzhau4.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\hp1wpi132n-8inm30yfxf.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\jxdrp2e3n2-29309obb47.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\compressed\nwbch760qb-29309obb47.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.development.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.CodingAcademy.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.CodingAcademy.Shared.props
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.CodingAcademy.Shared.props
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.CodingAcademy.Shared.props
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\refint\CodingAcademy.Shared.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\ref\CodingAcademy.Shared.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

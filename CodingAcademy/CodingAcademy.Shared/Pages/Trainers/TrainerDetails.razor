@@ -1,0 +1,76 @@
+﻿@page "/trainers/detail/{Id}"
+@inject ITrainerService TrainerService
+@inject NavigationManager NavManager
+
+<PageTitle>Detail Trainer</PageTitle>
+
+<h3>Detail Trainer</h3>
+
+@if (Trainer == null)
+{
+    <p><em>Memuat data...</em></p>
+}
+else
+{
+    <div>
+        <h4>@Trainer.Name</h4>
+
+        <!-- Menampilkan informasi trainer -->
+        <p><strong>Email:</strong> @Trainer.Email</p>
+        <p><strong>Nomor Telepon:</strong> @Trainer.Phone</p>
+        <p><strong>Alamat:</strong> @Trainer.Address</p>
+        <p><strong>Keahlian:</strong> @Trainer.Expertise</p>
+
+        <!-- Menampilkan daftar kursus yang diajarkan oleh trainer -->
+        <h5>Kursus yang Diajarkan:</h5>
+        @if (Trainer.Courses.Any())
+        {
+            <ul>
+                @foreach (var course in Trainer.Courses)
+                {
+                    <li>
+                        <strong>@course.Title</strong> - @course.DurationHours jam
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>Tidak ada kursus yang diajarkan oleh trainer ini.</p>
+        }
+    </div>
+
+    <button class="btn btn-secondary" @onclick="BackToList">Kembali</button>
+}
+
+@code {
+    [Parameter] public string Id { get; set; }  // Id diterima sebagai string
+
+    private TrainerDto? Trainer;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (int.TryParse(Id, out var trainerId))  // Konversi string ke int
+        {
+            try
+            {
+                // Memanggil API untuk mendapatkan data trainer berdasarkan ID
+                Trainer = await TrainerService.GetTrainerByIdAsync(trainerId);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error fetching trainer: {ex.Message}");
+            }
+        }
+        else
+        {
+            // Jika ID tidak valid, tampilkan pesan error di log
+            Console.WriteLine("ID tidak valid");
+        }
+    }
+
+    private void BackToList()
+    {
+        NavManager.NavigateTo("/trainers");
+    }
+}

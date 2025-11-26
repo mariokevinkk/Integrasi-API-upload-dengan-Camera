@@ -1,0 +1,115 @@
+﻿@page "/courses/edit/{Id}"
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+
+<PageTitle>Edit Course</PageTitle>
+
+<h3>Edit Course</h3>
+
+@if (course == null)
+{
+    <p><em>Memuat data...</em></p>
+}
+else
+{
+    <EditForm Model="@course" OnValidSubmit="HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="form-group">
+            <label for="Title">Judul Kursus</label>
+            <InputText id="Title" class="form-control" @bind-Value="course.Title" />
+        </div>
+
+        <div class="form-group">
+            <label for="Description">Deskripsi Kursus</label>
+            <InputTextArea id="Description" class="form-control" @bind-Value="course.Description" />
+        </div>
+
+        <div class="form-group">
+            <label for="DurationHours">Durasi (Jam)</label>
+            <InputNumber id="DurationHours" class="form-control" @bind-Value="course.DurationHours" />
+        </div>
+
+        <div class="form-group">
+            <label for="Price">Harga</label>
+            <InputNumber id="Price" class="form-control" @bind-Value="course.Price" />
+        </div>
+
+        <div class="form-group">
+            <label for="TrainerId">Pilih Trainer</label>
+            <InputSelect id="TrainerId" class="form-control" @bind-Value="course.TrainerId">
+                <option value="">Pilih Trainer</option>
+                @foreach (var trainer in trainers)
+                {
+                    <option value="@trainer.Id">@trainer.Name</option>
+                }
+            </InputSelect>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+    </EditForm>
+
+    <button class="btn btn-secondary mt-2" @onclick="BackToList">Kembali</button>
+}
+
+@code {
+    [Parameter] public string Id { get; set; }  // ID kursus diterima sebagai string
+
+    private CourseCreateUpdateDto course = new CourseCreateUpdateDto();
+    private List<TrainerSimpleDto> trainers = new List<TrainerSimpleDto>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (int.TryParse(Id, out var courseId))  // Mengonversi string ke int
+        {
+            try
+            {
+                // Mengambil data kursus berdasarkan ID
+                var courseDto = await CourseService.GetCourseByIdAsync(courseId);
+                if (courseDto != null)
+                {
+                    course = new CourseCreateUpdateDto
+                    {
+                        Title = courseDto.Title,
+                        Description = courseDto.Description,
+                        DurationHours = courseDto.DurationHours,
+                        Price = courseDto.Price,
+                        TrainerId = courseDto.Trainer.Id  // Menghubungkan ID trainer yang sudah ada
+                    };
+
+                    // Mengambil data trainer untuk dropdown
+                    trainers = await CourseService.GetTrainersAsync();
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error fetching course: {ex.Message}");
+            }
+        }
+        else
+        {
+            Console.WriteLine("ID tidak valid");
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        try
+        {
+            // Mengirimkan data kursus yang telah diperbarui
+            await CourseService.UpdateCourseAsync(int.Parse(Id), course);
+            // Setelah berhasil, kembali ke halaman daftar kursus
+            NavManager.NavigateTo("/courses");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error updating course: {ex.Message}");
+        }
+    }
+
+    private void BackToList()
+    {
+        NavManager.NavigateTo("/courses");
+    }
+}

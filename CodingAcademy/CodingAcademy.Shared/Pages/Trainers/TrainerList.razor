@@ -1,0 +1,97 @@
+﻿@page "/trainers"
+@inject ITrainerService TrainerService
+@inject NavigationManager NavManager
+@inject IJSRuntime JSRuntime
+
+<PageTitle>Daftar Trainer</PageTitle>
+
+<h3>Daftar Trainer</h3>
+<button class="btn btn-success mb-3" @onclick='@(() => NavManager.NavigateTo("trainers/create"))'>
+    <span class="bi bi-person-plus-fill"></span> + Tambah Trainer
+</button>
+<!-- Input Search -->
+<div class="mb-3">
+    <input type="text" class="form-control" placeholder="Cari Trainer..." @bind="searchQuery" />
+</div>
+
+
+
+@if (Trainers == null)
+{
+    <p><em>Memuat data...</em></p>
+}
+else if (!FilteredTrainers.Any())
+{
+    <p class="alert alert-warning">Tidak ada data Trainer yang ditemukan.</p>
+}
+else
+{
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Keahlian</th>
+                <th>Email</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in FilteredTrainers)
+            {
+                <tr>
+                    <td>@trainer.Name</td>
+                    <td>@trainer.Expertise</td>
+                    <td>@trainer.Email</td>
+                    <td>
+                        <button class="btn btn-info btn-sm" @onclick='@(() => NavManager.NavigateTo($"trainers/edit/{trainer.Id}"))'>Edit</button>
+                        <button class="btn btn-danger btn-sm" @onclick='@(() => DeleteTrainer(trainer.Id))'>Delete</button>
+                        <!-- Tombol Detail -->
+                        <button class="btn btn-primary btn-sm" @onclick='@(() => NavManager.NavigateTo($"trainers/detail/{trainer.Id}"))'>Detail</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<TrainerDto>? Trainers;
+    private string searchQuery = string.Empty;  // Variabel untuk pencarian
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            Trainers = await TrainerService.GetTrainersAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error fetching trainers: {ex.Message}");
+        }
+    }
+
+    // Filter trainers berdasarkan pencarian
+    private IEnumerable<TrainerDto> FilteredTrainers =>
+        Trainers?.Where(t => string.IsNullOrEmpty(searchQuery) ||
+                              t.Name.Contains(searchQuery, StringComparison.OrdinalIgnoreCase) ||
+                              t.Expertise.Contains(searchQuery, StringComparison.OrdinalIgnoreCase))
+        ?? Enumerable.Empty<TrainerDto>();
+
+    private async Task DeleteTrainer(int id)
+    {
+        bool confirmed = await JSRuntime.InvokeAsync<bool>("confirm", $"Anda yakin ingin menghapus Trainer ID {id}? Data kursus terkait juga akan terpengaruh.");
+
+        if (confirmed)
+        {
+            try
+            {
+                await TrainerService.DeleteTrainerAsync(id);
+                Trainers = await TrainerService.GetTrainersAsync();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error deleting trainer: {ex.Message}");
+            }
+        }
+    }
+}

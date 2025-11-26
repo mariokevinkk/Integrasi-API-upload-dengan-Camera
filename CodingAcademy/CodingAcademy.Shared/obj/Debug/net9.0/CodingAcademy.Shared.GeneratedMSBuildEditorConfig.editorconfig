@@ -1,0 +1,81 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows,browser
+build_property.RootNamespace = CodingAcademy.Shared
+build_property.RootNamespace = CodingAcademy.Shared
+build_property.ProjectDir = E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Courses/CourseCreate.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VDcmVhdGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Courses/CourseDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VEZXRhaWxzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Courses/CourseEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VFZGl0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Courses/CourseList.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlc1xDb3Vyc2VMaXN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Trainers/TrainerCreate.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lcnNcVHJhaW5lckNyZWF0ZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Trainers/TrainerDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lcnNcVHJhaW5lckRldGFpbHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Trainers/TrainerEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lcnNcVHJhaW5lckVkaXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Trainers/TrainerList.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lcnNcVHJhaW5lckxpc3QucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Um91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-8wdmthtise
+
+[E:/2025/Coba Clone/72230612_UTS_ProgMobile/CodingAcademy/CodingAcademy.Shared/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-xzm6idiv4m

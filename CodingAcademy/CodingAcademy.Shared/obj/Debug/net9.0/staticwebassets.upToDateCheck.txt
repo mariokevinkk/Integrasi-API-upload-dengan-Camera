@@ -1,0 +1,9 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\NewFolder\course-icon.png
+wwwroot\NewFolder\trainer-icon.png
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\wwwroot\bootstrap\bootstrap.min.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\wwwroot\app.css

@@ -1,0 +1,839 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\courses\\coursecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\courses\\coursecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy\\codingacademy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|solutionrelative:codingacademy\\codingacademy\\codingacademy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MARIO\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B95F346-6A08-4A3D-8DDA-20F37CF1E6C1}|CodingAcademy\\CodingAcademy.Web\\CodingAcademy.Web.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B95F346-6A08-4A3D-8DDA-20F37CF1E6C1}|CodingAcademy\\CodingAcademy.Web\\CodingAcademy.Web.csproj|solutionrelative:codingacademy\\codingacademy.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\courses\\courseedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\courses\\courseedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\courses\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\courses\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\dtos\\coursecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\iformfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\iformfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\formfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\formfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\trainers\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\trainers\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\wwwroot\\newfolder\\course-icon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\wwwroot\\newfolder\\course-icon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|solutionrelative:codingacademy\\codingacademy\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05A2A841-A11D-4F52-AE29-0FFBCE092ABC}|CodingAcademy\\CodingAcademy.Web.Client\\CodingAcademy.Web.Client.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05A2A841-A11D-4F52-AE29-0FFBCE092ABC}|CodingAcademy\\CodingAcademy.Web.Client\\CodingAcademy.Web.Client.csproj|solutionrelative:codingacademy\\codingacademy.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|solutionrelative:codingacademy\\codingacademy\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\courses\\coursedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\courses\\coursedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\trainers\\traineredit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\trainers\\traineredit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\trainers\\trainerdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\trainers\\trainerdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\pages\\trainers\\trainercreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\pages\\trainers\\trainercreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|solutionrelative:codingacademy\\codingacademy\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E3CF8C3-8A41-4217-A0E8-116540973E3F}|CodingAcademy\\CodingAcademy\\CodingAcademy.csproj|solutionrelative:codingacademy\\codingacademy\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\codingacademy.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\codingacademy.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\dtos\\trainersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\dtos\\trainersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy\\codingacademy.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8965A6-F921-40FB-AFAE-95E922D166E9}|CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj|solutionrelative:codingacademy\\codingacademy.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\dtos\\trainersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\dtos\\trainersimpledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|e:\\2025\\coba clone\\72230612_uts_progmobile\\codingacademy.backend\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4A56369-A44B-47F4-A3BD-230C663F18BB}|CodingAcademy.Backend\\CodingAcademy.Backend.csproj|solutionrelative:codingacademy.backend\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CodingAcademy.csproj",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\CodingAcademy.csproj",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy\\CodingAcademy.csproj",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\CodingAcademy.csproj",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy\\CodingAcademy.csproj",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T11:03:01.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "DocumentMoniker": "C:\\Users\\MARIO\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "ToolTip": "C:\\Users\\MARIO\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-26T10:56:02.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAAVAAAAAAAAAAAQwBMVAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-12T04:56:13.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "course-icon.png -  [English (United States)] - PNG [1080x1080, 24 bit, PNG]",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\course-icon.png",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\course-icon.png",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\course-icon.png -  [English (United States)] - PNG [1080x1080, 24 bit, PNG]",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\wwwroot\\NewFolder\\course-icon.png -  [English (United States)] - PNG [1080x1080, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-28T13:48:20.68Z",
+              "EditorCaption": " -  [English (United States)] - PNG [1080x1080, 24 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\wwwroot\\app.css",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\wwwroot\\app.css",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\wwwroot\\app.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T13:37:11.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy\\wwwroot\\app.css",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\wwwroot\\app.css",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T13:36:30.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseEdit.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseEdit.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseEdit.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseEdit.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseEdit.razor",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwD0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T03:58:13.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TrainerEdit.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerEdit.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerEdit.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerEdit.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerEdit.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T02:46:02.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TrainerCreate.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerCreate.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerCreate.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerCreate.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerCreate.razor",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T02:41:29.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseCreate.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseCreate.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseCreate.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseCreate.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseCreate.razor",
+              "ViewState": "AgIAANkAAAAAAAAAAAAIwO0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T02:26:15.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy\\wwwroot\\index.html",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\wwwroot\\index.html",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-26T02:04:33.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy\\MainPage.xaml",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\MainPage.xaml",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-26T01:53:29.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy\\MauiProgram.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy\\MauiProgram.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:47:44.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Home.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Home.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAIwPcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T01:46:23.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormFactor.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\FormFactor.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\FormFactor.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\FormFactor.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\FormFactor.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:40:10.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IFormFactor.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\IFormFactor.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\IFormFactor.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\IFormFactor.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\IFormFactor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:39:39.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CodingAcademy.Shared.csproj",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\CodingAcademy.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T09:57:21.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Web\\Program.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Web\\Program.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Web\\Program.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:54:47.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\_Imports.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\_Imports.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\_Imports.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:31:40.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TrainerDetails.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerDetails.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerDetails.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerDetails.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerDetails.razor",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowD0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:30:15.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TrainerList.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerList.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerList.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerList.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Trainers\\TrainerList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:30:08.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CourseDetails.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseDetails.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseDetails.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseDetails.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseDetails.razor",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAkwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:29:40.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseList.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseList.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseList.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseList.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Courses\\CourseList.razor",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:29:15.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Layout\\NavMenu.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:27:06.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Web.Client\\Program.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Web.Client\\Program.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Web.Client\\Program.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Web.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:21:18.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\TrainerService.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\TrainerService.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\TrainerService.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\TrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:05:54.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ITrainerService.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\ITrainerService.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\ITrainerService.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\ITrainerService.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\ITrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:05:40.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\CourseService.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\CourseService.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\CourseService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAkwHUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:05:05.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\ICourseService.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Services\\ICourseService.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Services\\ICourseService.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Services\\ICourseService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:04:48.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TrainerSimpleDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerSimpleDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerSimpleDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerSimpleDto.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerSimpleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:52.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TrainerDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerDto.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA5wBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:49.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TrainerCreateUpdateDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:46.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:43.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseCreateUpdateDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\DTOs\\CourseCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:40.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Counter.razor",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Pages\\Counter.razor",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:03:36.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Models\\Trainer.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Models\\Trainer.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:28.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CodingAcademy\\CodingAcademy.Shared\\Models\\Course.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy\\CodingAcademy.Shared\\Models\\Course.cs",
+              "RelativeToolTip": "CodingAcademy\\CodingAcademy.Shared\\Models\\Course.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:03:15.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CourseCreateUpdateDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\DTOs\\CourseCreateUpdateDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\CourseCreateUpdateDto.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\DTOs\\CourseCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:48:01.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TrainerCreateUpdateDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:47:18.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrainerDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\DTOs\\TrainerDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerDto.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\DTOs\\TrainerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:44:28.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\DTOs\\CourseDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:42:29.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TrainerSimpleDto.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerSimpleDto.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\DTOs\\TrainerSimpleDto.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\DTOs\\TrainerSimpleDto.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\DTOs\\TrainerSimpleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:42:13.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CodingAcademy.Backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T08:35:47.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Controllers\\CourseController.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:33:40.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Controllers\\TrainerController.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:33:05.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Program.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Program.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:30:59.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\appsettings.json",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\appsettings.json",
+              "RelativeToolTip": "CodingAcademy.Backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T08:30:17.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Data\\DataSeeder.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:29:56.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:29:23.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Models\\Course.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Models\\Course.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Models\\Course.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:28:24.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "CodingAcademy.Backend\\Models\\Trainer.cs",
+              "ToolTip": "E:\\2025\\Coba Clone\\72230612_UTS_ProgMobile\\CodingAcademy.Backend\\Models\\Trainer.cs",
+              "RelativeToolTip": "CodingAcademy.Backend\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:27:57.384Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

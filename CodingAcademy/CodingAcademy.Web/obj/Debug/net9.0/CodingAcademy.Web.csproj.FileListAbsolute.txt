@@ -1,0 +1,158 @@
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.runtime.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.staticwebassets.runtime.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.staticwebassets.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\appsettings.Development.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\appsettings.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugProxy.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Newtonsoft.Json.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.staticwebassets.runtime.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.staticwebassets.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.exe
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.deps.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.runtimeconfig.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Authorization.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Forms.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Web.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Metadata.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.JSInterop.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.JSInterop.WebAssembly.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.csproj.AssemblyReference.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.GeneratedMSBuildEditorConfig.editorconfig
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.AssemblyInfoInputs.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.AssemblyInfo.cs
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.csproj.CoreCompileInputs.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.MvcApplicationPartsAssemblyInfo.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.sourcelink.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\scopedcss\bundle\CodingAcademy.Web.styles.css
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\compressed\20uogsieoh-9c6ql9pl17.gz
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.development.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAc.6686CC11.Up2Date
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\refint\CodingAcademy.Web.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.pdb
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.genruntimeconfig.cache
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\ref\CodingAcademy.Web.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Http.dll
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.runtime.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.staticwebassets.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.staticwebassets.runtime.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.staticwebassets.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\appsettings.Development.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\appsettings.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\BrowserDebugProxy.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\BlazorDebugProxy\Newtonsoft.Json.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.staticwebassets.runtime.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.staticwebassets.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.exe
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.deps.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.runtimeconfig.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Authorization.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Forms.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.Web.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.AspNetCore.Metadata.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Http.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.JSInterop.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\Microsoft.JSInterop.WebAssembly.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Web.Client.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\bin\Debug\net9.0\CodingAcademy.Shared.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.csproj.AssemblyReference.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.GeneratedMSBuildEditorConfig.editorconfig
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.AssemblyInfoInputs.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.AssemblyInfo.cs
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.csproj.CoreCompileInputs.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.MvcApplicationPartsAssemblyInfo.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.sourcelink.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\scopedcss\bundle\CodingAcademy.Web.styles.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\compressed\20uogsieoh-9c6ql9pl17.gz
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.development.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAc.6686CC11.Up2Date
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\refint\CodingAcademy.Web.dll
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.pdb
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\CodingAcademy.Web.genruntimeconfig.cache
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web\obj\Debug\net9.0\ref\CodingAcademy.Web.dll

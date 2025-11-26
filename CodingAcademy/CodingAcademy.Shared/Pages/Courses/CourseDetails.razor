@@ -1,0 +1,128 @@
+﻿@page "/courses/detail/{Id}"
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+
+<PageTitle>Detail Kursus</PageTitle>
+
+<!-- CSS Internal -->
+<style>
+    /* Custom styles for the course detail page */
+    .card {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .card-title {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #007bff;
+    }
+
+    .card-body {
+        padding: 30px;
+    }
+
+    .trainer-info p {
+        font-size: 1.1rem;
+    }
+
+    hr {
+        border: 1px solid #e0e0e0;
+        margin: 20px 0;
+    }
+
+    button.btn-secondary {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+
+    .mb-3 {
+        margin-bottom: 1rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    strong {
+        color: #333;
+    }
+</style>
+
+<div class="container">
+    <h3 class="mb-4">Detail Kursus</h3>
+
+    @if (Course == null)
+    {
+        <p><em>Memuat data...</em></p>
+    }
+    else
+    {
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <!-- Title Section -->
+                <h4 class="card-title text-center mb-3">@Course.Title</h4>
+
+                <!-- Kursus Info Section -->
+                <div class="mb-3">
+                    <h5>Deskripsi Kursus</h5>
+                    <p>@Course.Description</p>
+                </div>
+
+                <!-- Durasi dan Harga Section -->
+                <div class="mb-3">
+                    <p><strong>Durasi:</strong> @Course.DurationHours jam</p>
+                    <p><strong>Harga:</strong> Rp @Course.Price.ToString("N0")</p>
+                </div>
+
+                <!-- Trainer Section -->
+                <hr />
+                <h5>Trainer: @Course.Trainer.Name</h5>
+                <div class="trainer-info">
+                    <p><strong>Email:</strong> @Course.Trainer.Email</p>
+                    <p><strong>Keahlian:</strong> @Course.Trainer.Expertise</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 text-center">
+            <button class="btn btn-secondary" @onclick="BackToList">Kembali ke Daftar Kursus</button>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter] public string Id { get; set; }  // Id diterima sebagai string
+
+    private CourseDto? Course;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (int.TryParse(Id, out var courseId))  // Konversi string ke int
+        {
+            try
+            {
+                Course = await CourseService.GetCourseByIdAsync(courseId);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error fetching course: {ex.Message}");
+            }
+        }
+        else
+        {
+            Console.WriteLine("ID tidak valid");
+        }
+    }
+
+    private void BackToList()
+    {
+        NavManager.NavigateTo("/courses");
+    }
+}

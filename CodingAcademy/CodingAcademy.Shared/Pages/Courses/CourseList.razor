@@ -1,0 +1,107 @@
+﻿@page "/courses"
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+@inject IJSRuntime JSRuntime
+
+<PageTitle>Daftar Kursus</PageTitle>
+
+<h3>Daftar Kursus</h3>
+<button class="btn btn-success mb-3" @onclick='@(() => NavManager.NavigateTo("courses/create"))'>
+    <span class="bi bi-plus-circle"></span> + Tambah Kursus
+</button>
+<!-- Input Search -->
+<div class="mb-3">
+    <input type="text" class="form-control" placeholder="Cari Kursus..." @bind="searchQuery" />
+</div>
+
+
+
+@if (Courses == null)
+{
+    <p><em>Memuat data...</em></p>
+}
+else if (!FilteredCourses.Any())
+{
+    <p class="alert alert-warning">Tidak ada data Kursus yang ditemukan.</p>
+}
+else
+{
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Cover</th>
+                <th>Judul Kursus</th>
+                <th>Trainer</th>
+                <th>Harga</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var course in FilteredCourses)
+            {
+                <tr>
+                    <td>
+                        @* <p>@course.CoverImage</p> *@
+                            @* <img src="@course.CoverImage" alt="Cover" width="80" height="80" style="object-fit: cover; border-radius: 8px;" /> *@
+                        <img src="@($"http://localhost:5168{course.CoverImage}")"
+                             alt="Cover"
+                             width="80"
+                             height="80"
+                             style="object-fit: cover; border-radius: 8px;" />
+                    </td>
+                    <td>@course.Title</td>
+                    <td>@course.Trainer.Name</td>
+                    <td>@course.Price.ToString("C0")</td>
+                    <td>
+                        <button class="btn btn-info btn-sm" @onclick='@(() => NavManager.NavigateTo($"courses/edit/{course.Id}"))'>Edit</button>
+                        <button class="btn btn-danger btn-sm" @onclick='@(() => DeleteCourse(course.Id))'>Delete</button>
+                        <button class="btn btn-primary btn-sm" @onclick='@(() => NavManager.NavigateTo($"courses/detail/{course.Id}"))'>Detail</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+}
+
+@code {
+    private List<CourseDto>? Courses;
+    private string searchQuery = string.Empty;  // Variabel untuk pencarian
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            Courses = await CourseService.GetCoursesAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error fetching courses: {ex.Message}");
+        }
+    }
+
+    // Filter courses berdasarkan pencarian
+    private IEnumerable<CourseDto> FilteredCourses =>
+        Courses?.Where(c => string.IsNullOrEmpty(searchQuery) ||
+                            c.Title.Contains(searchQuery, StringComparison.OrdinalIgnoreCase) ||
+                            c.Trainer.Name.Contains(searchQuery, StringComparison.OrdinalIgnoreCase))
+        ?? Enumerable.Empty<CourseDto>();
+
+    private async Task DeleteCourse(int id)
+    {
+        bool confirmed = await JSRuntime.InvokeAsync<bool>("confirm", $"Anda yakin ingin menghapus Kursus ID {id}?");
+
+        if (confirmed)
+        {
+            try
+            {
+                await CourseService.DeleteCourseAsync(id);
+                Courses = await CourseService.GetCoursesAsync();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error deleting course: {ex.Message}");
+            }
+        }
+    }
+}

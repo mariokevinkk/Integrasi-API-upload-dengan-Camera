@@ -1,0 +1,263 @@
+﻿@page "/"
+@using CodingAcademy.Shared.Services
+@inject IFormFactor FormFactor
+
+<PageTitle>Home - Coding Academy</PageTitle>
+
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f4f6f9;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #0056b3;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 2em;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        margin-bottom: 80px; /* Tambahkan ruang di atas footer */
+    }
+
+    h1, h2 {
+        color: #333;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+        padding-top: 20px;
+        border-bottom: 2px solid #0056b3;
+        display: inline-block;
+    }
+
+    .content {
+        margin-top: 20px;
+        text-align: center;
+        color: #666;
+        font-size: 1.2em;
+    }
+
+    .info {
+        margin-top: 20px;
+        background-color: #e9ecef;
+        padding: 15px;
+        border-radius: 5px;
+        font-size: 1.1em;
+        color: #333;
+    }
+
+    /* Gaya untuk bagian Siapa Kami */
+    .about-us {
+        text-align: left;
+        line-height: 1.6;
+        margin-bottom: 40px;
+    }
+
+        .about-us p {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+    /* Gaya untuk Data Statistik */
+    .stats-section {
+        background-color: #0056b3;
+        color: white;
+        padding: 40px 20px;
+        border-radius: 10px;
+        margin: 40px 0;
+        text-align: center;
+    }
+
+    .stat-item {
+        display: inline-block;
+        margin: 0 40px;
+        text-align: center;
+    }
+
+    .stat-number {
+        font-size: 3.5em;
+        font-weight: bold;
+        display: block;
+    }
+
+    .stat-label {
+        font-size: 1.2em;
+        display: block;
+        margin-top: 5px;
+    }
+
+    /* Gaya untuk Testimoni */
+    .testimonial-section {
+        margin: 40px 0;
+        text-align: center;
+    }
+
+    .testimonial-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .testimonial-card {
+        background-color: #e6f0ff; /* Warna latar belakang yang lebih cerah */
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        max-width: 350px;
+        text-align: left;
+    }
+
+    .testimonial-quote {
+        font-style: italic;
+        color: #444;
+        margin-bottom: 15px;
+        font-size: 1em;
+    }
+
+    .testimonial-author {
+        font-weight: bold;
+        color: #0056b3;
+        display: block;
+        margin-top: 10px;
+    }
+
+    .footer {
+        background-color: #0056b3;
+        color: white;
+        padding: 10px 0;
+        text-align: center;
+        font-size: 1.1em;
+        position: fixed; /* Ubah ke fixed agar tetap di bawah */
+        width: 100%;
+        bottom: 0;
+        box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn {
+        background-color: #0056b3;
+        color: white;
+        padding: 12px 25px; /* Sedikit lebih besar */
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 1.2em;
+        display: inline-block;
+        margin-top: 30px;
+        transition: background-color 0.3s;
+    }
+
+        .btn:hover {
+            background-color: #004080;
+        }
+
+    /* Media Queries untuk Responsif */
+    @@media (max-width: 768px) {
+        .stat-item {
+            display: block;
+            margin: 20px 0;
+        }
+
+        .testimonial-card {
+            max-width: 100%;
+        }
+    }
+
+</style>
+
+<header>
+    Coding Academy
+</header>
+
+<div class="container">
+    <h1>Selamat Datang di Coding Academy</h1>
+    <div class="content">
+        <p>Your journey to mastering coding starts here!</p>
+        <p>Jelajahi kursus kami, kenali pengajar terbaik, dan mulai karir Anda di dunia teknologi.</p>
+
+        <a href="/courses" class="btn"><strong>Jelajahi Kursus Kami</strong></a>
+    </div>
+
+    <hr />
+
+    <div class="about-us">
+        <h2>Siapa Kami?</h2>
+        <p>
+            <strong>Coding Academy</strong> adalah platform edukasi terdepan yang didedikasikan untuk menjembatani kesenjangan keterampilan di industri teknologi. Kami percaya bahwa coding adalah bahasa masa depan, dan setiap orang berhak untuk menguasainya.
+        </p>
+        <p>
+            Dengan kurikulum yang selalu diperbarui, pengajar berpengalaman dari industri, dan metode pembelajaran praktik-langsung, kami siap membimbing Anda dari nol hingga menjadi pengembang profesional yang siap kerja. Misi kami adalah memberdayakan Anda untuk <strong>menciptakan</strong> bukan hanya <strong>menggunakan</strong> teknologi.
+        </p>
+    </div>
+
+    <hr />
+
+    <div class="stats-section">
+        <h2 style="color:white">Pencapaian Kami</h2>
+        <div class="stat-item">
+            <span class="stat-number">1000+</span>
+            <span class="stat-label"><strong>Pengguna Aktif</strong></span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">50+</span>
+            <span class="stat-label"><strong>Total Kursus</strong></span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">4.9/5</span>
+            <span class="stat-label"><strong>Rating Rata-rata</strong></span>
+        </div>
+    </div>
+
+    <hr />
+
+    <div class="testimonial-section">
+        <h2>Apa Kata Alumni Kami?</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"Materi di Coding Academy sangat terstruktur dan mudah diikuti, bahkan untuk pemula seperti saya. Dalam 6 bulan, saya sudah berhasil mendapatkan pekerjaan pertama sebagai Front-End Developer!"</p>
+                <span class="testimonial-author">- Rina S., Front-End Developer</span>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"Code Review dari mentor sangat mendalam. Ini bukan hanya tentang belajar, tapi tentang membangun kebiasaan coding yang baik dan sesuai standar industri."</p>
+                <span class="testimonial-author">- Bima P., Back-End Specialist</span>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"Saya terkejut dengan kualitas kursusnya. Kontennya *up-to-date* dengan teknologi terbaru. Investasi terbaik untuk karir saya!"</p>
+                <span class="testimonial-author">- Fajar A., Mobile Developer</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="info">
+        <p>Diskon 50% dengan kode Voucher : MARIO2025</p>
+    </div>
+</div>
+
+<div class="footer">
+    &copy; 2025 Coding Academy - All rights reserved.
+</div>
+
+@code {
+    private string factor => FormFactor.GetFormFactor();
+    private string platform => FormFactor.GetPlatform();
+}

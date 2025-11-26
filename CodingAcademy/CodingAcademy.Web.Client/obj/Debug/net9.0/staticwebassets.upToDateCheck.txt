@@ -1,0 +1,6 @@
+wwwroot\NewFolder\course-icon.png
+wwwroot\NewFolder\trainer-icon.png
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\wwwroot\appsettings.Development.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\wwwroot\appsettings.json

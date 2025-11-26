@@ -1,0 +1,254 @@
+﻿@page "/courses/create"
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+@inject IJSRuntime JSRuntime
+
+<PageTitle>Tambah Kursus</PageTitle>
+
+<h3>Tambah Kursus Baru</h3>
+
+@* Tambahkan elemen untuk stream video dan canvas *@
+<div id="camera-container" class="mb-3" style="@(isCameraActive ? "display:block;" : "display:none;")">
+    <h4>Ambil Foto Cover</h4>
+    <video id="video-stream" width="320" height="240" autoplay></video>
+    <canvas id="canvas-capture" width="320" height="240" style="display:none;"></canvas>
+    <button class="btn btn-warning mt-2" @onclick="CapturePhoto">Ambil Gambar</button>
+    <button class="btn btn-secondary mt-2" @onclick="StopCameraAndClose">Batal</button>
+</div>
+
+@if (!string.IsNullOrEmpty(imageDataUrl))
+{
+    <div class="mb-3">
+        <h4>Preview Gambar</h4>
+        <img src="@imageDataUrl" style="max-width:320px; border: 2px solid green;" />
+        <p class="text-success"><small>Gambar siap diunggah saat Anda menyimpan kursus.</small></p>
+    </div>
+}
+
+
+<EditForm Model="@course" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group mb-3">
+        <label for="Title">Judul Kursus</label>
+        <InputText id="Title" class="form-control" @bind-Value="course.Title" />
+    </div>
+
+    @* ... (Form Group lainnya tetap sama) ... *@
+
+    <div class="form-group mb-3">
+        <label for="TrainerId">Pilih Trainer</label>
+        <InputSelect id="TrainerId" class="form-control" @bind-Value="course.TrainerId">
+            <option value="">Pilih Trainer</option>
+            @foreach (var trainer in trainers)
+            {
+                <option value="@trainer.Id">@trainer.Name</option>
+            }
+        </InputSelect>
+    </div>
+
+    <div class="form-group mb-3">
+        <label for="CoverImage">Upload Gambar Dari File (atau)</label>
+        <InputFile OnChange="HandleFileSelected" class="form-control" accept="image/*" />
+        @if (selectedFileName != null)
+        {
+            <p><small class="text-success">File dipilih: @selectedFileName</small></p>
+        }
+        else if (selectedFile == null && string.IsNullOrEmpty(imageDataUrl))
+        {
+            <p class="text-muted"><small>Belum ada file dipilih.</small></p>
+        }
+    </div>
+
+    <button type="button" class="btn btn-info mb-3" @onclick="StartCameraStream">
+        <span class="bi bi-camera"></span> Ambil Foto Kamera
+    </button>
+
+    <button type="submit" class="btn btn-primary">Tambah Kursus</button>
+</EditForm>
+
+<button class="btn btn-secondary mt-2" @onclick="BackToList">Kembali ke Daftar Kursus</button>
+
+@code {
+    private CourseCreateUpdateDto course { get; set; } = new CourseCreateUpdateDto();
+    private List<TrainerSimpleDto> trainers { get; set; } = new();
+
+    // Untuk file yang dipilih dari InputFile
+    private IBrowserFile? selectedFile;
+    private string? selectedFileName;
+
+    // Untuk gambar yang diambil dari Kamera
+    private string? imageDataUrl;
+    private bool isCameraActive = false;
+
+    // Harus ada di class yang menggunakan JS Interop untuk menahan referensi modul JS
+    // private IJSObjectReference? module;
+
+    // --- SETUP DAN INITIALIZATION ---
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            trainers = await CourseService.GetTrainersAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error fetching trainers: {ex.Message}");
+        }
+    }
+
+    // Load module JS saat komponen selesai dirender
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            // Definisikan fungsi JavaScript di sini
+            // Fungsi ini akan dipanggil oleh C# untuk mengontrol kamera
+            await JSRuntime.InvokeVoidAsync("eval", @"
+                window.cameraCapture = {
+                    startStream: async () => {
+                        const video = document.getElementById('video-stream');
+                        try {
+                            const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' } });
+                            video.srcObject = stream;
+                            video.play();
+                            return true;
+                        } catch (err) {
+                            console.error('Kamera gagal diakses: ', err);
+                            return false;
+                        }
+                    },
+                    stopStream: () => {
+                        const video = document.getElementById('video-stream');
+                        if (video.srcObject) {
+                            video.srcObject.getTracks().forEach(track => track.stop());
+                            video.srcObject = null;
+                        }
+                    },
+                    captureFrame: () => {
+                        const video = document.getElementById('video-stream');
+                        const canvas = document.getElementById('canvas-capture');
+                        const context = canvas.getContext('2d');
+                        context.drawImage(video, 0, 0, canvas.width, canvas.height);
+                        return canvas.toDataURL('image/jpeg');
+                    }
+                };
+            ");
+            // Ambil referensi ke object yang baru kita buat
+            // module = await JSRuntime.InvokeAsync<IJSObjectReference>("import", "./CourseCreate.razor");
+        }
+    }
+
+    // --- HANDLER UPLOAD FILE BIASA ---
+    private void HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+        selectedFileName = e.File.Name;
+        imageDataUrl = null; // Kosongkan data kamera jika memilih file
+    }
+
+    // --- HANDLER KAMERA ---
+    private async Task StartCameraStream()
+    {
+
+        // if (module != null)
+        // {
+        //     bool success = await JSRuntime.InvokeAsync<bool>("cameraCapture.startStream");
+        //     if (success)
+        //     {
+        //         isCameraActive = true;
+        //         selectedFile = null; Reset file upload
+        //         selectedFileName = null;
+        //     }
+        // }
+        bool success = await JSRuntime.InvokeAsync<bool>("cameraCapture.startStream");
+        if (success)
+        {
+            isCameraActive = true;
+            selectedFile = null;
+            selectedFileName = null;
+        }
+    }
+
+    private async Task CapturePhoto()
+    {
+        // if (module != null)
+        // {
+        // 1. Ambil data URL dari JS
+        var dataUrl = await JSRuntime.InvokeAsync<string>("cameraCapture.captureFrame");
+        imageDataUrl = dataUrl;
+
+        // 2. Hentikan kamera
+        await StopCameraStream();
+
+        // 3. Konversi Data URL menjadi IBrowserFile (Ini butuh implementasi di Service/JS)
+        // KARENA LAMA, kita akan menggunakan imageDataUrl saja dan konversi di HandleValidSubmit
+        // }
+    }
+
+    private async Task StopCameraStream()
+    {
+        // if (module != null)
+        // {
+        await JSRuntime.InvokeVoidAsync("cameraCapture.stopStream");
+        isCameraActive = false;
+        // }
+    }
+
+    private async Task StopCameraAndClose()
+    {
+        await StopCameraStream();
+        imageDataUrl = null;
+    }
+
+    // --- SUBMIT FINAL ---
+    // Di dalam CourseCreate.razor @code block
+
+    private async Task HandleValidSubmit()
+    {
+        try
+        {
+            // 1️⃣ Buat course dulu
+            var createdCourse = await CourseService.CreateCourseAsync(course);
+
+            if (createdCourse == null) return;
+
+            // 2. Upload file dari InputFile atau Kamera
+            if (selectedFile != null)
+            {
+                // Upload dari InputFile/Galeri
+                await CourseService.UploadCourseCoverAsync(createdCourse.Id, selectedFile);
+            }
+            else if (!string.IsNullOrEmpty(imageDataUrl))
+            {
+                // Upload dari Kamera (menggunakan Data URL)
+                await CourseService.UploadCourseCoverFromDataUrlAsync(
+          createdCourse.Id,
+          imageDataUrl,
+          "camera_capture.jpeg" // Nama file sementara
+                );
+            }
+
+            // 3️⃣ Kembali ke halaman daftar kursus
+            NavManager.NavigateTo("/courses");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error creating course: {ex.Message}");
+        }
+    }
+
+    private void BackToList() => NavManager.NavigateTo("/courses");
+
+    // --- DISPOSE ---
+    public async ValueTask DisposeAsync()
+    {
+        // Pastikan kamera dimatikan saat meninggalkan halaman
+        await StopCameraStream();
+        // if (module != null)
+        // {
+        // await module.DisposeAsync();
+        // }
+    }
+}

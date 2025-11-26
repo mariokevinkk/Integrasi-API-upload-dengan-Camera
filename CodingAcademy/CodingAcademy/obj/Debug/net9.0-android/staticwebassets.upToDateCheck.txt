@@ -1,0 +1,7 @@
+wwwroot\app.css
+wwwroot\index.html
+wwwroot\NewFolder\course-icon.png
+wwwroot\NewFolder\course-ison.png
+wwwroot\NewFolder\trainer-icon.png
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy\wwwroot\app.css
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy\wwwroot\index.html

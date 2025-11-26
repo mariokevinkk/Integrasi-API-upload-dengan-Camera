@@ -1,0 +1,188 @@
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\CodingAcademy\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+E:\2025\Coba Clone\72230612_UTS_ProgMobile\CodingAcademy\CodingAcademy.Shared\obj\Debug\net9.0\staticwebassets.build.json
